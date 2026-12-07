@@ -10,7 +10,7 @@ body {
 }
 
 .wrap {
-  width: min(1040px, 92%);
+  width: min(1100px, 92%);
   margin-inline: auto;
 }
 
